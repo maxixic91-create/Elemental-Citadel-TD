@@ -1,0 +1,64 @@
+{
+  "leaders": {"image":"enemies/endless.png","columns":3,"rows":1,"names":["warden","titan","dragon"]},
+  "specialists": {"image":"enemies/specialists.png","columns":4,"rows":2,
+    "names":["thief","saboteur","splitter","shielded","healer","flyer","digger","fragment"]},
+  "knight": {"image":"map/knight.png"},
+  "barracks": {"image":"map/barracks.png"},
+  "gold_mine": {"image":"map/gold-mine-v2.png","cart_sheet":"map/gold-mine.png","cart_top":824},
+  "elementals": {
+    "image": "elementals.png",
+    "columns": 4,
+    "rows": 2
+  },
+  "glyphs": {
+    "image": "ui/elemental-glyphs.png",
+    "columns": 4,
+    "rows": 2,
+    "names": ["air", "fire", "water", "earth", "arcane", "light", "shadow", "rank_star"]
+  },
+  "hud_glyphs": {
+    "image": "ui/hud-glyphs.png",
+    "columns": 4,
+    "rows": 2,
+    "rectangles": [
+      [0, 0, 443, 443], [443, 0, 444, 443], [887, 0, 443, 443], [1330, 0, 444, 443],
+      [0, 443, 466, 444], [466, 443, 421, 444], [887, 443, 443, 444], [1330, 443, 444, 444]
+    ],
+    "names": ["throne", "gold", "mine", "wave", "score", "damage", "range", "shield"]
+  },
+  "fighters": {
+    "variants": [
+      {"image": "fighters/common-a.png", "columns": 4, "rows": 2},
+      {"image": "fighters/common-b.png", "columns": 4, "rows": 2},
+      {"image": "fighters/rare.png", "columns": 4, "rows": 2}
+    ],
+    "overrides": [{"unit": [1, 0], "image": "references/fighter-spark.png"}],
+    "hybrids": [
+      {"parents": [[1, 0], [2, 0]], "row": 0},
+      {"parents": [[0, 0], [3, 0]], "row": 1},
+      {"parents": [[3, 0], [5, 0]], "row": 2}
+    ]
+  },
+  "enemies": {
+    "image": "enemies/enemy-atlas.png",
+    "columns": 2,
+    "rows": 2,
+    "names": ["armored", "runner", "relic", "boss"],
+    "basic_shard": "references/enemy-shard.png"
+  },
+  "terrain": {
+    "image": "map/terrain-atlas.png",
+    "columns": 4,
+    "rows": 1
+  },
+  "map_props": {
+    "image": "map/map-props-atlas.png",
+    "columns": 2,
+    "rows": 2,
+    "names": ["platform", "throne_crystal", "shrub", "spruce"]
+  },
+  "scenery": {
+    "road": "references/tile-stone-road.png",
+    "backdrop": "map/woodland-backdrop.png"
+  }
+}

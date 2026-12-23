@@ -1,0 +1,742 @@
+[
+  {
+    "id": "watch",
+    "category": "Волны",
+    "icon": "award_01",
+    "name": "Первый дозор",
+    "description": "Завершите первую волну.",
+    "event": "onWaveEnd",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "value": "wave"
+  },
+  {
+    "id": "hunter",
+    "category": "Волны",
+    "icon": "award_02",
+    "name": "Охотник за осколками",
+    "description": "Побеждайте врагов в любых режимах.",
+    "event": "onEnemyDeath",
+    "mode": "sum",
+    "targets": [
+      10,
+      50,
+      200
+    ]
+  },
+  {
+    "id": "pass",
+    "category": "Волны",
+    "icon": "award_03",
+    "name": "Защитник перевала",
+    "description": "Победите на карте «Змеиный перевал».",
+    "event": "onVictory",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "map": "01-pass"
+    }
+  },
+  {
+    "id": "fronts",
+    "category": "Волны",
+    "icon": "award_04",
+    "name": "Двойная стража",
+    "description": "Победите на карте «Два рубежа».",
+    "event": "onVictory",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "map": "02-fronts"
+    }
+  },
+  {
+    "id": "gates",
+    "category": "Волны",
+    "icon": "award_05",
+    "name": "Хозяин развилки",
+    "description": "Победите на карте «Развилка».",
+    "event": "onVictory",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "map": "03-gates"
+    }
+  },
+  {
+    "id": "crown",
+    "category": "Волны",
+    "icon": "award_06",
+    "name": "Целая корона",
+    "description": "Выиграйте кампанию без потери ОЗ Трона. Щит можно расходовать.",
+    "event": "onVictory",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "intact": true
+    }
+  },
+  {
+    "id": "beyond",
+    "category": "Волны",
+    "icon": "award_07",
+    "name": "За горизонтом",
+    "description": "Завершайте волны в бесконечном режиме.",
+    "event": "onWaveEnd",
+    "mode": "max",
+    "targets": [
+      10,
+      20,
+      40
+    ],
+    "value": "wave",
+    "when": {
+      "endless": true
+    }
+  },
+  {
+    "id": "dragon",
+    "category": "Волны",
+    "icon": "award_08",
+    "name": "Драконоборец",
+    "description": "Побеждайте Владыку разлома в бесконечном режиме.",
+    "event": "onEnemyDeath",
+    "mode": "sum",
+    "targets": [
+      1,
+      3,
+      10
+    ],
+    "when": {
+      "kind": "dragon"
+    }
+  },
+  {
+    "id": "gold",
+    "category": "Экономика",
+    "icon": "award_09",
+    "name": "Полная казна",
+    "description": "Накопите нужную сумму золота одновременно.",
+    "event": "onGoldChange",
+    "mode": "max",
+    "targets": [
+      250,
+      500,
+      1000
+    ],
+    "value": "gold"
+  },
+  {
+    "id": "depth",
+    "category": "Экономика",
+    "icon": "award_10",
+    "name": "В сердце горы",
+    "description": "Улучшите шахту до III уровня.",
+    "event": "onMineUpgrade",
+    "mode": "max",
+    "targets": [
+      3
+    ],
+    "value": "level"
+  },
+  {
+    "id": "veins",
+    "category": "Экономика",
+    "icon": "award_11",
+    "name": "Хозяин недр",
+    "description": "Постройте по шахте на всех трёх жилах одной карты.",
+    "event": "onBuild",
+    "mode": "max",
+    "targets": [
+      3
+    ],
+    "value": "mines",
+    "when": {
+      "kind": "mine"
+    }
+  },
+  {
+    "id": "income",
+    "category": "Экономика",
+    "icon": "award_12",
+    "name": "Золотая река",
+    "description": "Получайте золото от работающих шахт.",
+    "event": "onMinePayout",
+    "mode": "sum",
+    "targets": [
+      100,
+      500,
+      2000
+    ],
+    "value": "amount"
+  },
+  {
+    "id": "sale",
+    "category": "Экономика",
+    "icon": "award_13",
+    "name": "Выгодный обмен",
+    "description": "Продавайте бойцов за золото. Возврат при слиянии не считается.",
+    "event": "onSale",
+    "mode": "sum",
+    "targets": [
+      60,
+      300,
+      1200
+    ],
+    "value": "amount"
+  },
+  {
+    "id": "interest",
+    "category": "Экономика",
+    "icon": "award_14",
+    "name": "Рачительный казначей",
+    "description": "Получите 18 G процентов за одну волну.",
+    "event": "onWaveEnd",
+    "mode": "max",
+    "targets": [
+      18
+    ],
+    "value": "interest"
+  },
+  {
+    "id": "contract",
+    "category": "Экономика",
+    "icon": "award_15",
+    "name": "Риск оплачен",
+    "description": "Завершайте волны с контрактом.",
+    "event": "onWaveEnd",
+    "mode": "sum",
+    "targets": [
+      1,
+      5,
+      20
+    ],
+    "when": {
+      "contract": true
+    }
+  },
+  {
+    "id": "boost",
+    "category": "Экономика",
+    "icon": "award_16",
+    "name": "Горячая смена",
+    "description": "Успешно запускайте овердрайв шахты. Аварии не считаются.",
+    "event": "onMineBoost",
+    "mode": "sum",
+    "targets": [
+      1,
+      5,
+      15
+    ]
+  },
+  {
+    "id": "spark",
+    "category": "Башни",
+    "icon": "award_17",
+    "name": "Первая искра",
+    "description": "Призовите первого бойца. Бесплатный призыв тоже считается.",
+    "event": "onSummon",
+    "mode": "max",
+    "targets": [
+      1
+    ]
+  },
+  {
+    "id": "stars",
+    "category": "Башни",
+    "icon": "award_18",
+    "name": "Тройная звезда",
+    "description": "Соберите бойца с тремя звёздами.",
+    "event": "onMerge",
+    "mode": "max",
+    "targets": [
+      3
+    ],
+    "value": "stars"
+  },
+  {
+    "id": "pairs",
+    "category": "Башни",
+    "icon": "award_19",
+    "name": "Алхимик",
+    "description": "Собирайте разные пары стихий. Нажмите, чтобы увидеть список.",
+    "event": "onMerge",
+    "mode": "unique",
+    "targets": [
+      1,
+      7,
+      21
+    ],
+    "value": "recipe",
+    "when": {
+      "size": 2
+    }
+  },
+  {
+    "id": "triples",
+    "category": "Башни",
+    "icon": "award_20",
+    "name": "Тайный круг",
+    "description": "Найдите три тайных рецепта из трёх стихий.",
+    "event": "onMerge",
+    "mode": "unique",
+    "targets": [
+      1,
+      2,
+      3
+    ],
+    "value": "recipe",
+    "when": {
+      "size": 3
+    }
+  },
+  {
+    "id": "school",
+    "category": "Башни",
+    "icon": "award_21",
+    "name": "Одна школа",
+    "description": "Разместите на поле бойцов одной стихии без гибридов.",
+    "event": "onFormation",
+    "mode": "max",
+    "targets": [
+      3,
+      5,
+      7
+    ],
+    "value": "same"
+  },
+  {
+    "id": "banner",
+    "category": "Башни",
+    "icon": "award_22",
+    "name": "Семь знамён",
+    "description": "Соберите на поле все семь стихий. Гибриды тоже считаются.",
+    "event": "onFormation",
+    "mode": "max",
+    "targets": [
+      7
+    ],
+    "value": "elements"
+  },
+  {
+    "id": "ceiling",
+    "category": "Башни",
+    "icon": "award_23",
+    "name": "Последняя грань",
+    "description": "Улучшите бойца до 9/9 или гибрид до 13/13.",
+    "event": "onFighterUpgrade",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "full": true
+    }
+  },
+  {
+    "id": "rune",
+    "category": "Башни",
+    "icon": "award_24",
+    "name": "Начертатель",
+    "description": "Выберите руну и мастерство у одного бойца.",
+    "event": "onFighterUpgrade",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "mastery": true
+    }
+  },
+  {
+    "id": "garrison",
+    "category": "Гарнизон",
+    "icon": "award_25",
+    "name": "Под знаменем",
+    "description": "Постройте первые казармы.",
+    "event": "onBuild",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "kind": "barracks"
+    }
+  },
+  {
+    "id": "together",
+    "category": "Гарнизон",
+    "icon": "award_26",
+    "name": "Плечом к плечу",
+    "description": "Выведите двух рыцарей из одних казарм одновременно.",
+    "event": "onGuardSpawn",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "pair": true
+    }
+  },
+  {
+    "id": "revive",
+    "category": "Гарнизон",
+    "icon": "award_27",
+    "name": "Снова в строю",
+    "description": "Возрождайте павших рыцарей. Первый выход не считается.",
+    "event": "onGuardSpawn",
+    "mode": "sum",
+    "targets": [
+      5,
+      25,
+      100
+    ],
+    "when": {
+      "revived": true
+    }
+  },
+  {
+    "id": "alive",
+    "category": "Гарнизон",
+    "icon": "award_28",
+    "name": "Ни одного павшего",
+    "description": "Завершите волну без гибели рыцарей. Хотя бы один должен вступить в бой.",
+    "event": "onWaveEnd",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "survived": true
+    }
+  },
+  {
+    "id": "training",
+    "category": "Гарнизон",
+    "icon": "award_29",
+    "name": "Военная академия",
+    "description": "Обучите один гарнизон всем четырём навыкам.",
+    "event": "onTraining",
+    "mode": "max",
+    "targets": [
+      4
+    ],
+    "value": "count"
+  },
+  {
+    "id": "rescue",
+    "category": "Гарнизон",
+    "icon": "award_30",
+    "name": "Срочный сбор",
+    "description": "Возвращайте павших рыцарей за золото.",
+    "event": "onGuardSpawn",
+    "mode": "sum",
+    "targets": [
+      1,
+      5,
+      20
+    ],
+    "when": {
+      "paid": true,
+      "revived": true
+    }
+  },
+  {
+    "id": "counter",
+    "category": "Гарнизон",
+    "icon": "award_31",
+    "name": "Ответный удар",
+    "description": "Обучите рыцарей контратаке и наносите ответные удары.",
+    "event": "onCounter",
+    "mode": "sum",
+    "targets": [
+      10,
+      50,
+      200
+    ]
+  },
+  {
+    "id": "aid",
+    "category": "Гарнизон",
+    "icon": "award_32",
+    "name": "Полевая помощь",
+    "description": "Лечите рыцарей. Считаются только реально восстановленные ОЗ.",
+    "event": "onGuardHeal",
+    "mode": "sum",
+    "targets": [
+      100,
+      500,
+      2000
+    ],
+    "value": "amount"
+  },
+  {
+    "id": "alone",
+    "category": "Испытания",
+    "icon": "award_33",
+    "name": "Своими силами",
+    "description": "Со второй волны пройдите волну без призыва на подготовке.",
+    "event": "onWaveEnd",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "wave": {
+        ">=": 2
+      },
+      "summons": 0
+    }
+  },
+  {
+    "id": "miner",
+    "category": "Испытания",
+    "icon": "award_34",
+    "name": "Без кирки",
+    "description": "Выиграйте кампанию без шахт.",
+    "event": "onVictory",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "mines": 0
+    }
+  },
+  {
+    "id": "speed",
+    "category": "Испытания",
+    "icon": "award_35",
+    "name": "Стремительная победа",
+    "description": "Выиграйте кампанию, ведя все бои на скорости 2×.",
+    "event": "onVictory",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "fast": true
+    }
+  },
+  {
+    "id": "magic",
+    "category": "Испытания",
+    "icon": "award_36",
+    "name": "Чистая магия",
+    "description": "Выиграйте кампанию без казарм.",
+    "event": "onVictory",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "barracks": 0
+    }
+  },
+  {
+    "id": "veterans",
+    "category": "Испытания",
+    "icon": "award_37",
+    "name": "Старая гвардия",
+    "description": "Победите без новых призывов с подготовки к 6-й волне.",
+    "event": "onVictory",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "veterans": true
+    }
+  },
+  {
+    "id": "earth",
+    "category": "Испытания",
+    "icon": "award_38",
+    "name": "Без помощи небес",
+    "description": "Выиграйте кампанию без «Метеора», «Заморозки» и «Щита».",
+    "event": "onVictory",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "spells": 0
+    }
+  },
+  {
+    "id": "perfect",
+    "category": "Испытания",
+    "icon": "award_39",
+    "name": "Не пройти",
+    "description": "Завершайте волны подряд без прорывов и сбежавших врагов.",
+    "event": "onWaveEnd",
+    "mode": "max",
+    "targets": [
+      3,
+      5,
+      10
+    ],
+    "value": "streak"
+  },
+  {
+    "id": "bonus",
+    "category": "Испытания",
+    "icon": "award_40",
+    "name": "На своих условиях",
+    "description": "Выиграйте 10-ю волну кампании с контрактом.",
+    "event": "onWaveEnd",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "when": {
+      "contract": true,
+      "wave": 10,
+      "campaign": true
+    }
+  },
+  {
+    "id": "survive",
+    "category": "Секреты",
+    "icon": "award_41",
+    "name": "На волоске",
+    "description": "Победите с 1 ОЗ Трона до автоматического лечения.",
+    "event": "onVictory",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "hidden": true,
+    "when": {
+      "hp": 1
+    }
+  },
+  {
+    "id": "thief",
+    "category": "Секреты",
+    "icon": "award_42",
+    "name": "Верни кошель",
+    "description": "Остановите убегающего вора до того, как он унесёт добычу.",
+    "event": "onEnemyDeath",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "hidden": true,
+    "when": {
+      "kind": "thief",
+      "loot": {
+        ">": 0
+      }
+    }
+  },
+  {
+    "id": "last",
+    "category": "Секреты",
+    "icon": "award_43",
+    "name": "В последний миг",
+    "description": "Прервите заклинание босса за 0,3 с или меньше до завершения.",
+    "event": "onInterrupt",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "hidden": true,
+    "when": {
+      "remaining": {
+        "<=": 0.3
+      }
+    }
+  },
+  {
+    "id": "meteor",
+    "category": "Секреты",
+    "icon": "award_44",
+    "name": "Небесный камень",
+    "description": "Уничтожьте не менее трёх врагов одним «Метеором».",
+    "event": "onSpellImpact",
+    "mode": "max",
+    "targets": [
+      3
+    ],
+    "value": "hits",
+    "hidden": true,
+    "when": {
+      "spell": 0
+    }
+  },
+  {
+    "id": "ice",
+    "category": "Секреты",
+    "icon": "award_45",
+    "name": "Ледяная витрина",
+    "description": "Заморозьте не менее пяти врагов за одно применение «Заморозки».",
+    "event": "onSpellImpact",
+    "mode": "max",
+    "targets": [
+      5
+    ],
+    "value": "hits",
+    "hidden": true,
+    "when": {
+      "spell": 1
+    }
+  },
+  {
+    "id": "broke",
+    "category": "Секреты",
+    "icon": "award_46",
+    "name": "Пустые карманы",
+    "description": "Начните волну с 0 G и завершите её без потери ОЗ Трона.",
+    "event": "onWaveEnd",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "hidden": true,
+    "when": {
+      "broke": true,
+      "undamaged": true
+    }
+  },
+  {
+    "id": "alchemy",
+    "category": "Секреты",
+    "icon": "award_47",
+    "name": "Из одной искры",
+    "description": "Соедините Искорку и Каплю в Парового Алхимика.",
+    "event": "onMerge",
+    "mode": "max",
+    "targets": [
+      1
+    ],
+    "hidden": true,
+    "when": {
+      "alchemist": true
+    }
+  },
+  {
+    "id": "council",
+    "category": "Секреты",
+    "icon": "award_48",
+    "name": "Совет троих",
+    "description": "Разместите на поле Владыку бурь, Стража рассвета и Пламя бездны одновременно.",
+    "event": "onFormation",
+    "mode": "max",
+    "targets": [
+      3
+    ],
+    "value": "distinct_triples",
+    "hidden": true
+  }
+]

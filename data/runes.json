@@ -1,0 +1,622 @@
+{
+  "0": [
+    {
+      "name": "Рикошет",
+      "description": "сосед получает {v}% урона",
+      "action": "hit",
+      "target": "near",
+      "condition": "any",
+      "value": 40.0,
+      "count": 1
+    },
+    {
+      "name": "Зенит",
+      "description": "дополнительный удар по ближайшему летуну в радиусе башни на {v}%",
+      "action": "hit",
+      "target": "flyer",
+      "condition": "any",
+      "value": 80.0,
+      "count": 1
+    }
+  ],
+  "1": [
+    {
+      "name": "Угли",
+      "description": "поджог цели на 2 с с уроном {v} ОЗ/с",
+      "action": "burn",
+      "target": "target",
+      "condition": "any",
+      "value": 8.0,
+      "count": 1
+    },
+    {
+      "name": "Искропад",
+      "description": "два соседа получают по {v}% урона",
+      "action": "hit",
+      "target": "near",
+      "condition": "any",
+      "value": 24.0,
+      "count": 2
+    }
+  ],
+  "2": [
+    {
+      "name": "Иней",
+      "description": "замедление двух соседей на {v} с",
+      "action": "slow",
+      "target": "near",
+      "condition": "any",
+      "value": 1.2,
+      "count": 2
+    },
+    {
+      "name": "Живая вода",
+      "description": "раненый рыцарь восстанавливает {v} ОЗ",
+      "action": "heal",
+      "target": "hurt",
+      "condition": "any",
+      "value": 8.0,
+      "count": 1
+    }
+  ],
+  "3": [
+    {
+      "name": "Таран",
+      "description": "по цели с бронёй дополнительно {v}% урона",
+      "action": "hit",
+      "target": "target",
+      "condition": "armor",
+      "value": 70.0,
+      "count": 1
+    },
+    {
+      "name": "Гранит",
+      "description": "ближайший к цели рыцарь получает {v} щита",
+      "action": "shield",
+      "target": "guard",
+      "condition": "any",
+      "value": 8.0,
+      "count": 1
+    }
+  ],
+  "4": [
+    {
+      "name": "Линза",
+      "description": "цель в дальней трети радиуса получает дополнительно {v}% урона",
+      "action": "hit",
+      "target": "target",
+      "condition": "far",
+      "value": 65.0,
+      "count": 1
+    },
+    {
+      "name": "Созвездие",
+      "description": "по {v}% урона трём соседям",
+      "action": "hit",
+      "target": "near",
+      "condition": "any",
+      "value": 16.0,
+      "count": 3
+    }
+  ],
+  "5": [
+    {
+      "name": "Надежда",
+      "description": "рыцарь с запасом менее половины ОЗ восстанавливает {v} ОЗ",
+      "action": "heal",
+      "target": "hurt",
+      "condition": "critical",
+      "value": 12.0,
+      "count": 1
+    },
+    {
+      "name": "Ореол",
+      "description": "два ближайших к цели рыцаря получают по {v} щита",
+      "action": "shield",
+      "target": "guard",
+      "condition": "any",
+      "value": 4.0,
+      "count": 2
+    }
+  ],
+  "6": [
+    {
+      "name": "Жатва",
+      "description": "по цели с остатком до 30% ОЗ дополнительно {v}% урона",
+      "action": "hit",
+      "target": "target",
+      "condition": "weak",
+      "value": 90.0,
+      "count": 1
+    },
+    {
+      "name": "Засада",
+      "description": "по цели, у которой до попадания было не менее 80% ОЗ, дополнительно {v}%",
+      "action": "hit",
+      "target": "target",
+      "condition": "fresh",
+      "value": 65.0,
+      "count": 1
+    }
+  ],
+  "0,1": [
+    {
+      "name": "Огненный след",
+      "description": "поджечь до двух соседей за целью на 2 с, {v} ОЗ/с",
+      "action": "burn",
+      "target": "behind",
+      "condition": "any",
+      "value": 5.0,
+      "count": 2
+    },
+    {
+      "name": "Тяга",
+      "description": "горящий летун в радиусе получает ещё {v}% урона",
+      "action": "hit",
+      "target": "hot_flyer",
+      "condition": "any",
+      "value": 100.0,
+      "count": 1
+    }
+  ],
+  "0,2": [
+    {
+      "name": "Град",
+      "description": "до трёх замедленных соседей получают по {v}%",
+      "action": "hit",
+      "target": "slowed",
+      "condition": "any",
+      "value": 24.0,
+      "count": 3
+    },
+    {
+      "name": "Морось",
+      "description": "замедлить самого быстрого врага в радиусе на {v} с",
+      "action": "slow",
+      "target": "swift",
+      "condition": "any",
+      "value": 2.0,
+      "count": 1
+    }
+  ],
+  "0,3": [
+    {
+      "name": "Каменная пыль",
+      "description": "если цель оглушена, замедлить двух её соседей на {v} с",
+      "action": "slow",
+      "target": "near",
+      "condition": "stunned",
+      "value": 1.6,
+      "count": 2
+    },
+    {
+      "name": "Утёс",
+      "description": "оглушить ближайшего к Трону соседа на {v} с",
+      "action": "stun",
+      "target": "front",
+      "condition": "any",
+      "value": 0.45,
+      "count": 1
+    }
+  ],
+  "0,4": [
+    {
+      "name": "Развилка",
+      "description": "по {v}% урона второму и третьему ближайшим соседям",
+      "action": "hit",
+      "target": "fork",
+      "condition": "any",
+      "value": 30.0,
+      "count": 2
+    },
+    {
+      "name": "Накопитель",
+      "description": "если у цели нет соседей, она получает ещё {v}%",
+      "action": "hit",
+      "target": "target",
+      "condition": "alone",
+      "value": 66.0,
+      "count": 1
+    }
+  ],
+  "0,5": [
+    {
+      "name": "Лёгкая поступь",
+      "description": "ближайший к цели рыцарь вне боя получает {v} щита",
+      "action": "shield",
+      "target": "free",
+      "condition": "any",
+      "value": 12.0,
+      "count": 1
+    },
+    {
+      "name": "Встречный ветер",
+      "description": "замедлить ближайшего к раненому рыцарю врага на {v} с",
+      "action": "slow",
+      "target": "danger",
+      "condition": "any",
+      "value": 1.8,
+      "count": 1
+    }
+  ],
+  "0,6": [
+    {
+      "name": "Удушье",
+      "description": "одинокая цель замедляется на {v} с",
+      "action": "slow",
+      "target": "target",
+      "condition": "alone",
+      "value": 2.0,
+      "count": 1
+    },
+    {
+      "name": "Сквозняк",
+      "description": "ближайший сосед позади цели получает {v}% урона",
+      "action": "hit",
+      "target": "behind",
+      "condition": "any",
+      "value": 55.0,
+      "count": 1
+    }
+  ],
+  "1,2": [
+    {
+      "name": "Кипение",
+      "description": "горящая цель получает ещё {v}%",
+      "action": "hit",
+      "target": "target",
+      "condition": "burning",
+      "value": 60.0,
+      "count": 1
+    },
+    {
+      "name": "Туман",
+      "description": "два соседа в пределах взрыва замедляются на {v} с",
+      "action": "slow",
+      "target": "near",
+      "condition": "any",
+      "value": 1.4,
+      "count": 2
+    }
+  ],
+  "1,3": [
+    {
+      "name": "Шлак",
+      "description": "горящая бронированная цель оглушается на {v} с",
+      "action": "stun",
+      "target": "target",
+      "condition": "hot_armor",
+      "value": 0.6,
+      "count": 1
+    },
+    {
+      "name": "Брызги лавы",
+      "description": "при попадании по броне два соседа получают по {v}%",
+      "action": "hit",
+      "target": "near",
+      "condition": "armor",
+      "value": 35.0,
+      "count": 2
+    }
+  ],
+  "1,4": [
+    {
+      "name": "Цепной запал",
+      "description": "перенести огонь с горящей цели на трёх соседей на 2 с, {v} ОЗ/с",
+      "action": "burn",
+      "target": "near",
+      "condition": "burning",
+      "value": 4.0,
+      "count": 3
+    },
+    {
+      "name": "Фитиль",
+      "description": "ещё не горевшая до удара цель загорается на 2 с, {v} ОЗ/с",
+      "action": "burn",
+      "target": "target",
+      "condition": "unlit",
+      "value": 12.0,
+      "count": 1
+    }
+  ],
+  "1,5": [
+    {
+      "name": "Тёплый пепел",
+      "description": "попадание по горящей цели лечит раненого рыцаря на {v} ОЗ",
+      "action": "heal",
+      "target": "hurt",
+      "condition": "burning",
+      "value": 12.0,
+      "count": 1
+    },
+    {
+      "name": "Полдень",
+      "description": "при полном здоровье Трона цель получает дополнительно {v}%",
+      "action": "hit",
+      "target": "target",
+      "condition": "safe",
+      "value": 48.0,
+      "count": 1
+    }
+  ],
+  "1,6": [
+    {
+      "name": "Погребальный костёр",
+      "description": "при добивании поджечь двух соседей на 2 с, {v} ОЗ/с",
+      "action": "burn",
+      "target": "near",
+      "condition": "killed",
+      "value": 8.0,
+      "count": 2
+    },
+    {
+      "name": "Чёрное пламя",
+      "description": "цель с менее чем половиной ОЗ горит 3 с, {v} ОЗ/с",
+      "action": "burn_long",
+      "target": "target",
+      "condition": "wounded",
+      "value": 10.0,
+      "count": 1
+    }
+  ],
+  "2,3": [
+    {
+      "name": "Зыбучий песок",
+      "description": "замедленный враг в контакте с рыцарем оглушается на {v} с",
+      "action": "stun",
+      "target": "target",
+      "condition": "pinned",
+      "value": 0.65,
+      "count": 1
+    },
+    {
+      "name": "Глина",
+      "description": "ближайший к замедленной цели рыцарь получает {v} щита",
+      "action": "shield",
+      "target": "guard",
+      "condition": "chilled",
+      "value": 10.0,
+      "count": 1
+    }
+  ],
+  "2,4": [
+    {
+      "name": "Осколки льда",
+      "description": "вокруг оглушённой цели три соседа получают по {v}%",
+      "action": "hit",
+      "target": "near",
+      "condition": "stunned",
+      "value": 28.0,
+      "count": 3
+    },
+    {
+      "name": "Переохлаждение",
+      "description": "замедлить самого здорового соседа на {v} с",
+      "action": "slow",
+      "target": "healthiest",
+      "condition": "any",
+      "value": 2.4,
+      "count": 1
+    }
+  ],
+  "2,5": [
+    {
+      "name": "Перелив",
+      "description": "если нет раненых рыцарей, ближайший к цели получает {v} щита",
+      "action": "shield",
+      "target": "guard",
+      "condition": "healthy",
+      "value": 12.0,
+      "count": 1
+    },
+    {
+      "name": "Купель",
+      "description": "двое с наименьшим здоровьем восстанавливают по {v} ОЗ",
+      "action": "heal",
+      "target": "hurt",
+      "condition": "any",
+      "value": 6.0,
+      "count": 2
+    }
+  ],
+  "2,6": [
+    {
+      "name": "Глубина",
+      "description": "самый продвинувшийся замедленный враг в радиусе получает {v}%",
+      "action": "hit",
+      "target": "cold_front",
+      "condition": "any",
+      "value": 70.0,
+      "count": 1
+    },
+    {
+      "name": "Холодная тень",
+      "description": "замедлить двух соседей с неполным здоровьем на {v} с",
+      "action": "slow",
+      "target": "injured",
+      "condition": "any",
+      "value": 1.8,
+      "count": 2
+    }
+  ],
+  "3,4": [
+    {
+      "name": "Сейсмическая волна",
+      "description": "до двух соседей с бронёй оглушаются на {v} с",
+      "action": "stun",
+      "target": "armored",
+      "condition": "any",
+      "value": 0.35,
+      "count": 2
+    },
+    {
+      "name": "Самоцвет",
+      "description": "при ударе по броне ближайший рыцарь в бою получает {v} щита",
+      "action": "shield",
+      "target": "fighting",
+      "condition": "armor",
+      "value": 12.0,
+      "count": 1
+    }
+  ],
+  "3,5": [
+    {
+      "name": "Крепостная стена",
+      "description": "при наличии щита Трона два сражающихся рыцаря получают по {v} щита",
+      "action": "shield",
+      "target": "fighting",
+      "condition": "wall",
+      "value": 6.0,
+      "count": 2
+    },
+    {
+      "name": "Часовой",
+      "description": "при отсутствии щита Трона замедлить цель на {v} с",
+      "action": "slow",
+      "target": "target",
+      "condition": "exposed",
+      "value": 2.2,
+      "count": 1
+    }
+  ],
+  "3,6": [
+    {
+      "name": "Ржавчина",
+      "description": "оглушённая цель с бронёй получает ещё {v}% урона",
+      "action": "hit",
+      "target": "target",
+      "condition": "broken",
+      "value": 85.0,
+      "count": 1
+    },
+    {
+      "name": "Кандалы",
+      "description": "замедлить двух ближайших бронированных соседей на {v} с",
+      "action": "slow",
+      "target": "armored",
+      "condition": "any",
+      "value": 2.0,
+      "count": 2
+    }
+  ],
+  "4,5": [
+    {
+      "name": "Призма",
+      "description": "противник раненого рыцаря получает {v}% урона",
+      "action": "hit",
+      "target": "duel",
+      "condition": "any",
+      "value": 55.0,
+      "count": 1
+    },
+    {
+      "name": "Белая руна",
+      "description": "рыцарь, у которого до удара было меньше всего ОЗ среди раненых, получает {v} щита",
+      "action": "shield",
+      "target": "prior",
+      "condition": "any",
+      "value": 8.0,
+      "count": 1
+    }
+  ],
+  "4,6": [
+    {
+      "name": "Отзвук",
+      "description": "сосед с наименьшим здоровьем получает {v}% урона",
+      "action": "hit",
+      "target": "weakest",
+      "condition": "any",
+      "value": 50.0,
+      "count": 1
+    },
+    {
+      "name": "Обратная волна",
+      "description": "при ударе по боссу до трёх обычных соседей получают по {v}%",
+      "action": "hit",
+      "target": "ordinary",
+      "condition": "boss",
+      "value": 32.0,
+      "count": 3
+    }
+  ],
+  "5,6": [
+    {
+      "name": "Сумерки",
+      "description": "при здоровье Трона ниже половины все рыцари восстанавливают по {v} ОЗ",
+      "action": "heal",
+      "target": "guard",
+      "condition": "danger_hp",
+      "value": 4.0,
+      "count": 99
+    },
+    {
+      "name": "Венец ночи",
+      "description": "при полном здоровье Трона раненая цель получает ещё {v}% урона",
+      "action": "hit",
+      "target": "target",
+      "condition": "eclipse",
+      "value": 55.0,
+      "count": 1
+    }
+  ],
+  "1,2,0": [
+    {
+      "name": "Грозовой фронт",
+      "description": "до четырёх соседей получают по {v}%",
+      "action": "hit",
+      "target": "near",
+      "condition": "any",
+      "value": 22.0,
+      "count": 4
+    },
+    {
+      "name": "Смерч",
+      "description": "два летуна в радиусе замедляются на {v} с",
+      "action": "slow",
+      "target": "flyer",
+      "condition": "any",
+      "value": 2.4,
+      "count": 2
+    }
+  ],
+  "0,3,5": [
+    {
+      "name": "Линия обороны",
+      "description": "до трёх рыцарей в бою получают по {v} щита",
+      "action": "shield",
+      "target": "fighting",
+      "condition": "any",
+      "value": 6.0,
+      "count": 3
+    },
+    {
+      "name": "Первый луч",
+      "description": "раненый рыцарь восстанавливает {v} ОЗ, если поблизости есть оглушённый враг",
+      "action": "heal",
+      "target": "protected",
+      "condition": "any",
+      "value": 16.0,
+      "count": 1
+    }
+  ],
+  "4,6,1": [
+    {
+      "name": "Адская цепь",
+      "description": "до трёх горящих соседей получают по {v}%",
+      "action": "hit",
+      "target": "hot",
+      "condition": "any",
+      "value": 36.0,
+      "count": 3
+    },
+    {
+      "name": "Багровая метка",
+      "description": "босс загорается на 3 с, {v} ОЗ/с",
+      "action": "burn_long",
+      "target": "target",
+      "condition": "boss",
+      "value": 14.0,
+      "count": 1
+    }
+  ]
+}
